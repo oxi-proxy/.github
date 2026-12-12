@@ -18,7 +18,7 @@
 | Repository | What it is |
 |---|---|
 | [clash-rs](https://github.com/oxi-proxy/clash-rs) | The proxy core: Clash-compatible configuration, many protocols, TUN and a built-in dashboard |
-| [clash-rs-desktop](https://github.com/oxi-proxy/clash-rs-desktop) | Choclite for Desktop, a one-switch client for Windows and Linux |
+| [clash-rs-desktop](https://github.com/oxi-proxy/clash-rs-desktop) | ChocLite for Desktop, a one-switch client for Windows and Linux |
 | [plugins](https://github.com/oxi-proxy/plugins) | Outbound protocols as WebAssembly components |
 | [docs](https://github.com/oxi-proxy/docs) | Source of the user manual, in English and Chinese |
 
