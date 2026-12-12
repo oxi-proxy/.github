@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/oxi-proxy/clash-rs"><img width="140" src="https://github.com/oxi-proxy/clash-rs/assets/543405/76122ef1-eac8-478a-8ba4-ca5e54f8e272" alt="ClashRS"></a>
+  <a href="https://github.com/oxi-proxy/clash-rs"><img width="140" src="https://raw.githubusercontent.com/oxi-proxy/.github/HEAD/profile/logo.svg" alt="oxi-proxy"></a>
 </p>
 
 <h1 align="center">oxi-proxy</h1>
